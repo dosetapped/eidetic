@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "eidetic.modid.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "EideticLevelRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
